@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>I'm Sorry ❤️</title>
+
+<meta name="theme-color" content="#111827">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========= LOADER ========= -->
+
+<div id="loader">
+
+<div class="loaderBox">
+
+<div class="loaderHeart">❤️</div>
+
+<h2>Loading...</h2>
+
+<p>Please wait...</p>
+
+</div>
+
+</div>
+
+<!-- ========= BACKGROUND ========= -->
+
+<div id="rain"></div>
+
+<div id="particles"></div>
+
+<div id="heartsContainer"></div>
+
+<div id="petalsContainer"></div>
+
+<div id="sparkleContainer"></div>
+
+<!-- ========= MUSIC ========= -->
+
+<audio id="bgMusic" loop>
+
+<source src="song.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn">🎵</button>
+
+<!-- ========= APP ========= -->
+
+<div class="app">
+
+<header>
+
+<div class="logo">❤️</div>
+
+<h2>I'm Sorry...</h2>
+
+</header>
+
+<!-- ========= PAGE 1 ========= -->
+
+<section class="page active" id="page1">
+
+<div class="glass">
+
+<h1>Forgive Me...</h1>
+
+<p>
+
+Jan...
+
+Aaj sirf itna kehna chahta hoon ke
+
+meri har saans mein tum ho.
+
+Main tumhe kabhi hurt nahi karna chahta tha.
+
+</p>
+
+<div class="heartbeat">💔</div>
+
+<button class="nextBtn" data-next="page2">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ========= PAGE 2 ========= -->
+
+<section class="page" id="page2">
+
+<div class="glass">
+
+<h2>My Letter 💌</h2>
+
+<div class="letterBox">
+
+<p id="typingText"></p>
+
+</div>
+
+<button class="nextBtn" data-next="page3">
+
+Continue
+
+</button>
+
+</div>
+
+</section>
+<!-- ==========================
+PAGE 3
+========================== -->
+
+<section class="page" id="page3">
+
+<div class="glass">
+
+<h2>Our Beautiful Memories ❤️</h2>
+
+<p>
+
+Har photo mujhe woh pal yaad dilati hai...
+
+jahan main sabse zyada tumhe yaad karta tha. ❤️
+
+</p>
+
+<div class="gallery">
+
+<button id="prevPhoto" class="galleryBtn">
+
+❮
+
+</button>
+
+<div class="galleryFrame">
+
+<img
+id="galleryImage"
+src="photo1.jpg"
+alt="Memory">
+
+</div>
+
+<button id="nextPhoto" class="galleryBtn">
+
+❯
+
+</button>
+
+</div>
+
+<div class="galleryCounter">
+
+<span id="photoCount">
+
+1 / 5
+
+</span>
+
+</div>
+
+<button class="nextBtn" data-next="page4">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================
+PAGE 4
+========================== -->
+
+<section class="page" id="page4">
+
+<div class="glass">
+
+<h2>I Need You... ❤️</h2>
+
+<p>
+
+Jan...
+
+Main tumse bohot pyar karta hoon.
+
+Tumhe khone se bohot darta hoon.
+
+Main tumhare baghair ek pal bhi nahi reh sakta.
+
+Mujhe sirf ek mauka de do...
+
+Main sab kuch theek kar dunga.
+
+❤️
+
+</p>
+
+<div class="heartbeat">
+
+💖
+
+</div>
+
+<button class="nextBtn" data-next="page5">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ==========================
+PAGE 5
+========================== -->
+
+<section class="page" id="page5">
+
+<div class="glass">
+
+<h2>One Last Request... 🥺</h2>
+
+<p>
+
+Agar meri wajah se
+
+tumhari aankhon mein kabhi aansu aaye,
+
+to dil se maafi chahta hoon.
+
+Main har din tumhare liye
+
+aur behtar insaan banunga.
+
+Bas...
+
+mujhe apni zindagi se
+
+kabhi door mat karna. ❤️
+
+</p>
+
+<button class="nextBtn" data-next="page6">
+
+Final Page ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- ==========================
+PAGE 6
+========================== -->
+
+<section class="page" id="page6">
+
+<div class="glass">
+
+<h1>Thank You ❤️</h1>
+
+<p class="finalMessage">
+
+Jan...
+
+Agar tum yahan tak aa gayi ho,
+
+to bas itna kehna chahta hoon...
+
+Thank you...
+
+Meri baat sunne ke liye.
+
+Meri feelings ko samajhne ke liye.
+
+Aur meri zindagi ka
+
+sabse khoobsurat hissa
+
+banne ke liye.
+
+Main tumse bohot pyar karta hoon.
+
+Tumhare bina meri duniya adhuri hai.
+
+Aur hamesha tumse hi pyar karta rahunga. ❤️
+
+</p>
+
+<div class="finalHeart">
+
+💖
+
+</div>
+
+<div class="endButtons">
+
+<button id="restartBtn">
+
+❤️ Read Again
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- ==========================
+FOOTER
+========================== -->
+
+<footer>
+
+<div class="footerContent">
+
+<h3>
+
+Made by Waleed ❤️
+
+</h3>
+
+<p>
+
+Every heartbeat still whispers your name...
+
+Forever and Always. ❤️
+
+</p>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
